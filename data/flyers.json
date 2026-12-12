@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:01:11.365Z",
+  "updatedAt": "2026-12-12T12:18:07.135Z",
   "categories": [
     "精肉",
     "鮮魚",
@@ -26,18 +26,12 @@
         {
           "name": "香薫ウインナー",
           "price": 199,
-          "unit": "1束(2P)",
+          "unit": "2袋1束",
           "category": "精肉"
         },
         {
           "name": "国内産 豚小間切",
           "price": 89,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "牛ヒレステーキ用",
-          "price": 159,
           "unit": "100g当り",
           "category": "精肉"
         },
@@ -48,133 +42,127 @@
           "category": "精肉"
         },
         {
-          "name": "国産 豚ロース・生姜焼用",
+          "name": "国産 豚ロースとんかつ用",
           "price": 99,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "国内産 若どりムネ身",
-          "price": 55,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "熊本県産 黒毛和牛切落し",
-          "price": 299,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "国内産 豚モモ切落し",
-          "price": 89,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "国産黒毛和牛うす切",
+          "name": "黒毛和牛肩うす切",
           "price": 500,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "国産黒毛和牛肩焼肉用",
+          "name": "黒毛和牛焼肉用",
           "price": 500,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "国産黒毛和牛ロースステーキ",
+          "name": "黒毛和牛赤身切落し",
+          "price": 400,
+          "unit": "100g当り",
+          "category": "精肉"
+        },
+        {
+          "name": "国産 牛ロースステーキ",
           "price": 599,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "国産黒毛和牛切落し",
-          "price": 399,
+          "name": "国産 豚ヒレビロック",
+          "price": 129,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "牛バラカルビ焼肉用",
-          "price": 250,
+          "name": "国産 豚ロース切落し",
+          "price": 99,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "国内産 牛ホルモン(シマ腸)",
-          "price": 299,
+          "name": "国産 若どり肩肉",
+          "price": 89,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "牛バラ切落し(すき焼用)",
-          "price": 199,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "生ムキエビ",
-          "price": 199,
+          "name": "ボイルタコ(お刺身用)",
+          "price": 349,
           "unit": "100g当り",
           "category": "鮮魚"
         },
         {
-          "name": "生サーモンブロック",
-          "price": 399,
+          "name": "インド産 バナメイ無頭エビ",
+          "price": 139,
           "unit": "100g当り",
           "category": "鮮魚"
         },
         {
-          "name": "ボイルタコ",
-          "price": 299,
+          "name": "生サーモンブロック(お刺身用)",
+          "price": 349,
           "unit": "100g当り",
           "category": "鮮魚"
         },
         {
-          "name": "エバラ すき焼のたれ",
-          "price": 259,
-          "unit": "1本(500ml)",
-          "category": "その他"
+          "name": "明治屋特製 エビフライ",
+          "price": 899,
+          "unit": "1パック(10尾)",
+          "category": "惣菜"
         },
         {
-          "name": "CGC 無調整豆乳",
-          "price": 159,
-          "unit": "1パック(1000ml)",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "エバラ バリ旨 焼肉のたれ",
-          "price": 199,
-          "unit": "1本(580g)",
-          "category": "その他"
-        },
-        {
-          "name": "若鶏モモ唐揚げ",
+          "name": "いも天スティック",
           "price": 99,
           "unit": "100g当り",
           "category": "惣菜"
         },
         {
-          "name": "アボカド",
+          "name": "宮崎産 きゅうり",
+          "price": 79,
+          "unit": "1袋(2本入)",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "ブロッコリー",
+          "price": 99,
+          "unit": "1株",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "ほうれん草",
+          "price": 99,
+          "unit": "1袋",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "トマト",
+          "price": 129,
+          "unit": "1パック(2コ入)",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "りんご",
+          "price": 99,
+          "unit": "各1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "バナナ",
+          "price": 99,
+          "unit": "1袋",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "さけるチーズ",
           "price": 149,
-          "unit": "各1点",
-          "category": "野菜・果物"
+          "unit": "各1パック(50g)",
+          "category": "卵・乳製品"
         },
         {
-          "name": "だいまかん",
-          "price": 399,
-          "unit": "1箱",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "国産上白糖",
-          "price": 100,
-          "unit": "1袋(1kg)",
-          "category": "その他"
-        },
-        {
-          "name": "うまかっちゃん",
+          "name": "ハウス うまかっちゃん",
           "price": 299,
           "unit": "1袋(5食入)",
           "category": "その他"
@@ -186,27 +174,15 @@
           "category": "その他"
         },
         {
-          "name": "EXVオリーブオイル",
+          "name": "コルドリーヴァ EXVオリーブオイル",
           "price": 599,
           "unit": "1本(455g)",
           "category": "その他"
         },
         {
-          "name": "生切り餅",
+          "name": "断然お得 生切り餅",
           "price": 799,
           "unit": "1袋(1kg)",
-          "category": "その他"
-        },
-        {
-          "name": "ココナッツサブレ",
-          "price": 89,
-          "unit": "各1袋",
-          "category": "その他"
-        },
-        {
-          "name": "CGC ポテトチップス",
-          "price": 199,
-          "unit": "各1袋",
           "category": "その他"
         },
         {
@@ -216,166 +192,22 @@
           "category": "その他"
         },
         {
-          "name": "黒毛和牛 肩うす切",
-          "price": 500,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "黒毛和牛 肩焼肉用",
-          "price": 500,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "黒毛和牛 赤身切落し",
-          "price": 400,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "黒毛和牛 肩ロースすき切",
-          "price": 359,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "牛ホルモン(シマ腸)",
-          "price": 299,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "豚レバーブロック 1本物",
-          "price": 129,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "豚ロース切落し",
-          "price": 99,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "豚小間切",
-          "price": 89,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "豚モモ切落し",
-          "price": 89,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "若どり肩肉",
-          "price": 99,
-          "unit": "100g当り",
-          "category": "精肉"
-        },
-        {
-          "name": "ボイルタコ",
-          "price": 349,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "バナメイ無頭エビ",
-          "price": 139,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "生サーモンブロック",
-          "price": 349,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "特製エビフライ",
-          "price": 899,
-          "unit": "1パック(10尾)",
-          "category": "惣菜"
-        },
-        {
-          "name": "きゅうり",
-          "price": 79,
-          "unit": "1袋(2本入)",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "ほうれん草",
-          "price": 99,
-          "unit": "1袋",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "ブロッコリー",
-          "price": 99,
-          "unit": "1本",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "銀ダラみりん",
-          "price": 799,
-          "unit": "1パック(5切)",
-          "category": "鮮魚"
-        },
-        {
-          "name": "塩サバフィレ",
-          "price": 599,
-          "unit": "1パック(3枚)",
-          "category": "鮮魚"
-        },
-        {
-          "name": "りんご",
-          "price": 99,
-          "unit": "各1玉",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "バナナ",
-          "price": 86,
-          "unit": "1袋",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "雪印メグミルク さけるチーズ",
-          "price": 149,
-          "unit": "各1パック(50g)",
-          "category": "卵・乳製品"
-        },
-        {
-          "name": "タカノおかめ納豆",
+          "name": "おかめ納豆",
           "price": 79,
           "unit": "1パック(45g×3)",
-          "category": "卵・乳製品"
+          "category": "その他"
         },
         {
-          "name": "3食瓦焼そば",
-          "price": 179,
-          "unit": "1袋(3食入)",
+          "name": "日清のどん兵衛",
+          "price": 99,
+          "unit": "各1個",
           "category": "その他"
         },
         {
           "name": "アサヒ スーパードライ",
           "price": 999,
-          "unit": "1パック(350ml×6缶)",
+          "unit": "1ケース(350ml×6缶)",
           "category": "飲料・お酒"
-        },
-        {
-          "name": "日清のどん兵衛",
-          "price": 299,
-          "unit": "各1袋",
-          "category": "その他"
-        },
-        {
-          "name": "いも天スティック",
-          "price": 99,
-          "unit": "100g当り",
-          "category": "惣菜"
         }
       ],
       "flyerImageUrls": [
@@ -395,13 +227,13 @@
           "category": "野菜・果物"
         },
         {
-          "name": "国産黒毛和牛 各種",
+          "name": "国産黒毛和牛 モモ各種",
           "price": 780,
           "unit": "100gあたり",
           "category": "精肉"
         },
         {
-          "name": "ゴールドスペシャル 各種",
+          "name": "UCC ゴールドスペシャル",
           "price": 598,
           "unit": "1袋",
           "category": "飲料・お酒"
@@ -413,63 +245,39 @@
           "category": "卵・乳製品"
         },
         {
-          "name": "国産若鶏モモ肉",
+          "name": "若鶏もも肉",
           "price": 79,
           "unit": "100gあたり",
           "category": "精肉"
         },
         {
-          "name": "国産若鶏ムネ肉",
+          "name": "国産 豚肉こま切れ",
           "price": 69,
           "unit": "100gあたり",
           "category": "精肉"
         },
         {
-          "name": "国産豚バラスライス",
-          "price": 199,
-          "unit": "100gあたり",
-          "category": "精肉"
-        },
-        {
-          "name": "生かき加熱用",
-          "price": 198,
-          "unit": "100gあたり",
-          "category": "鮮魚"
-        },
-        {
-          "name": "みかん",
-          "price": 650,
-          "unit": "1箱",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "グリーンキウイ",
-          "price": 880,
-          "unit": "1パック",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "辛子明太子・たらこ",
+          "name": "辛子明太子",
           "price": 980,
           "unit": "1パック",
           "category": "鮮魚"
         },
         {
-          "name": "スナックえんどう",
-          "price": 128,
-          "unit": "1袋",
+          "name": "キウイフルーツ",
+          "price": 880,
+          "unit": "1盛",
           "category": "野菜・果物"
         },
         {
-          "name": "国産豚肉切落し",
+          "name": "国産豚肉バラうすぎり",
           "price": 128,
           "unit": "100gあたり",
           "category": "精肉"
         },
         {
-          "name": "国産牛ロースステーキ用",
+          "name": "牛サーロインステーキ",
           "price": 799,
-          "unit": "100gあたり",
+          "unit": "1枚",
           "category": "精肉"
         },
         {
@@ -481,14 +289,8 @@
         {
           "name": "ほうれん草",
           "price": 128,
-          "unit": "1袋",
+          "unit": "1束",
           "category": "野菜・果物"
-        },
-        {
-          "name": "特製お惣菜セット",
-          "price": 599,
-          "unit": "1パック",
-          "category": "惣菜"
         }
       ],
       "flyerImageUrls": [
@@ -527,18 +329,6 @@
           "category": "精肉"
         },
         {
-          "name": "塩さばフィーレ",
-          "price": 1390,
-          "unit": "4枚",
-          "category": "鮮魚"
-        },
-        {
-          "name": "白菜",
-          "price": 199,
-          "unit": "1/2カット",
-          "category": "野菜・果物"
-        },
-        {
           "name": "牛バラ切り落とし",
           "price": 169,
           "unit": "100g当り",
@@ -551,40 +341,16 @@
           "category": "精肉"
         },
         {
-          "name": "塩数の子",
-          "price": 690,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "連干柿",
-          "price": 599,
-          "unit": "1袋",
-          "category": "野菜・果物"
-        },
-        {
           "name": "豚ロースしゃぶしゃぶ用",
           "price": 99,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "みなもと鶏手羽とろ(肩肉)",
+          "name": "みなもと鶏 手羽とろ(肩肉)",
           "price": 89,
           "unit": "100g当り",
           "category": "精肉"
-        },
-        {
-          "name": "定塩銀鮭切身",
-          "price": 1590,
-          "unit": "6切・1パック",
-          "category": "鮮魚"
-        },
-        {
-          "name": "長ねぎ",
-          "price": 199,
-          "unit": "1束",
-          "category": "野菜・果物"
         },
         {
           "name": "アンガス牛肩ロース切り落とし",
@@ -599,18 +365,6 @@
           "category": "精肉"
         },
         {
-          "name": "活〆ぶり刺身用(養殖)",
-          "price": 390,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "あまおう",
-          "price": 1800,
-          "unit": "2パック・1箱",
-          "category": "野菜・果物"
-        },
-        {
           "name": "黒毛和牛肩すき焼き用切り落とし",
           "price": 499,
           "unit": "100g当り",
@@ -621,24 +375,6 @@
           "price": 499,
           "unit": "100g当り",
           "category": "精肉"
-        },
-        {
-          "name": "生アトランティックサーモン刺身用(養殖)",
-          "price": 390,
-          "unit": "100g当り",
-          "category": "鮮魚"
-        },
-        {
-          "name": "ボイルズワイガニハーフポーション",
-          "price": 4990,
-          "unit": "700g入1箱",
-          "category": "鮮魚"
-        },
-        {
-          "name": "玉葱",
-          "price": 299,
-          "unit": "大入り・1ネット",
-          "category": "野菜・果物"
         },
         {
           "name": "国産牛プルコギ用味付",
@@ -653,6 +389,72 @@
           "category": "精肉"
         },
         {
+          "name": "塩さばフィーレ",
+          "price": 1390,
+          "unit": "4枚",
+          "category": "鮮魚"
+        },
+        {
+          "name": "塩数の子",
+          "price": 690,
+          "unit": "100g当り",
+          "category": "鮮魚"
+        },
+        {
+          "name": "定塩銀鮭切身",
+          "price": 1590,
+          "unit": "1パック",
+          "category": "鮮魚"
+        },
+        {
+          "name": "活〆ぶり刺身用(養殖)",
+          "price": 390,
+          "unit": "100g当り",
+          "category": "鮮魚"
+        },
+        {
+          "name": "生アトランティックサーモン刺身用(養殖)",
+          "price": 390,
+          "unit": "100g当り",
+          "category": "鮮魚"
+        },
+        {
+          "name": "ボイルズワイガニハーフポーション",
+          "price": 4990,
+          "unit": "700g入1袋",
+          "category": "鮮魚"
+        },
+        {
+          "name": "白菜",
+          "price": 199,
+          "unit": "1/2カット",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "連干柿",
+          "price": 599,
+          "unit": "1組",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "長ねぎ",
+          "price": 199,
+          "unit": "1束",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "あまおう",
+          "price": 1800,
+          "unit": "2パック・1箱",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "玉葱",
+          "price": 299,
+          "unit": "大入り・1ネット",
+          "category": "野菜・果物"
+        },
+        {
           "name": "みかん",
           "price": 999,
           "unit": "3kg・1箱",
@@ -665,7 +467,7 @@
           "category": "惣菜"
         },
         {
-          "name": "フライドチキン(ドラム＆サイ)",
+          "name": "フライドチキン(ドラム&サイ)",
           "price": 699,
           "unit": "4本入",
           "category": "惣菜"
@@ -683,19 +485,19 @@
           "category": "惣菜"
         },
         {
-          "name": "和風！豚トロピザ(柚子胡椒)",
+          "name": "和風!豚トロピザ(柚子胡椒)",
           "price": 500,
           "unit": "1枚",
           "category": "惣菜"
         },
         {
-          "name": "ピュアふぶき",
+          "name": "一正蒲鉾 ピュアふぶき",
           "price": 149,
           "unit": "100g",
           "category": "その他"
         },
         {
-          "name": "白身魚揚げ",
+          "name": "一正蒲鉾 白身魚揚げ",
           "price": 199,
           "unit": "8個入",
           "category": "その他"
@@ -713,27 +515,15 @@
           "category": "その他"
         },
         {
-          "name": "炭酸水プレーン",
+          "name": "ライフドリンクカンパニー 炭酸水 プレーン",
           "price": 888,
           "unit": "500ml×24本",
           "category": "飲料・お酒"
         },
         {
-          "name": "お鏡餅まる餅入り干支",
+          "name": "たいまつ お鏡餅 まる餅入り 干支",
           "price": 299,
           "unit": "60g",
-          "category": "その他"
-        },
-        {
-          "name": "栗甘露煮(大)",
-          "price": 999,
-          "unit": "930g",
-          "category": "その他"
-        },
-        {
-          "name": "ポテトチップスBIGBAG 各種",
-          "price": 222,
-          "unit": "各1袋",
           "category": "その他"
         },
         {
@@ -743,9 +533,21 @@
           "category": "卵・乳製品"
         },
         {
-          "name": "寿司はね2帖",
+          "name": "寿しはね2帖",
           "price": 699,
           "unit": "20枚入",
+          "category": "その他"
+        },
+        {
+          "name": "栗甘露煮(大)",
+          "price": 999,
+          "unit": "930g",
+          "category": "その他"
+        },
+        {
+          "name": "カルビー ポテトチップスBIGBAG 各種",
+          "price": 222,
+          "unit": "各1袋",
           "category": "その他"
         }
       ],
@@ -758,8 +560,147 @@
       "id": "marukyo-harada",
       "name": "マルキョウ原田店",
       "sourceUrl": "https://www.shufoo.net/pntweb/shopDetail/291159/",
-      "status": "extract_failed",
-      "items": [],
+      "status": "ok",
+      "items": [
+        {
+          "name": "国産 豚小間切れ",
+          "price": 129,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産 若鶏モモ切身 鍋物用",
+          "price": 129,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "アメリカ産 豚ロースとんかつ用",
+          "price": 99,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "ハウス シチューミクス",
+          "price": 199,
+          "unit": "1個",
+          "category": "その他"
+        },
+        {
+          "name": "雪印 クリームチーズ",
+          "price": 399,
+          "unit": "1個",
+          "category": "卵・乳製品"
+        },
+        {
+          "name": "日清 あっさりおいしいカップヌードル",
+          "price": 99,
+          "unit": "1個",
+          "category": "その他"
+        },
+        {
+          "name": "明治 ブルガリアヨーグルト",
+          "price": 149,
+          "unit": "1個",
+          "category": "卵・乳製品"
+        },
+        {
+          "name": "玉ねぎ",
+          "price": 59,
+          "unit": "1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "国産 若鶏モモ肉(生)",
+          "price": 109,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "アメリカ産 豚肉ロース生姜焼き用",
+          "price": 139,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産 豚肉バラスライス",
+          "price": 239,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産 若鶏ムネ肉(生)",
+          "price": 99,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "トマト",
+          "price": 99,
+          "unit": "1個",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "ミニトマト",
+          "price": 139,
+          "unit": "1パック",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "国産 豚肉ヒレブロック",
+          "price": 239,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産 若鶏手羽先(生)",
+          "price": 119,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "オーストラリア産 牛肉モモ切り落とし",
+          "price": 299,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産たまご",
+          "price": 199,
+          "unit": "1パック",
+          "category": "卵・乳製品"
+        },
+        {
+          "name": "白ねぎ",
+          "price": 199,
+          "unit": "1束",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "サンふじりんご",
+          "price": 199,
+          "unit": "1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "おいしいメンチカツ",
+          "price": 299,
+          "unit": "3ヶ入1パック",
+          "category": "惣菜"
+        },
+        {
+          "name": "厚切りヒレカツ",
+          "price": 399,
+          "unit": "1パック",
+          "category": "惣菜"
+        },
+        {
+          "name": "アサヒ アルパカ 各種",
+          "price": 499,
+          "unit": "1本",
+          "category": "飲料・お酒"
+        }
+      ],
       "flyerImageUrls": [
         "https://ipqcache2.shufoo.net/c/2026/12/07/c/1359086990270/index/img/0_200_0.jpg",
         "https://ipqcache2.shufoo.net/c/2026/12/07/c/1359086990270/index/img/0_200_1.jpg",
@@ -775,8 +716,81 @@
       "id": "direx-hara",
       "name": "ダイレックス原店",
       "sourceUrl": "https://tokubai.co.jp/%E3%83%80%E3%82%A4%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9/33142",
-      "status": "extract_failed",
-      "items": [],
+      "status": "ok",
+      "items": [
+        {
+          "name": "特上にぎり寿司",
+          "price": 555,
+          "unit": "10貫",
+          "category": "惣菜"
+        },
+        {
+          "name": "無頭エビ",
+          "price": 258,
+          "unit": "100g当り",
+          "category": "鮮魚"
+        },
+        {
+          "name": "バナナ",
+          "price": 179,
+          "unit": "1カット",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "ピーマン",
+          "price": 129,
+          "unit": "1袋",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "みかん",
+          "price": 780,
+          "unit": "1ネット",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "生レンコン",
+          "price": 49,
+          "unit": "100g当り",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "りんご",
+          "price": 199,
+          "unit": "1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "長芋",
+          "price": 69,
+          "unit": "100g当り",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "苺",
+          "price": 980,
+          "unit": "1パック",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "きゃべつ",
+          "price": 199,
+          "unit": "1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "アボカド",
+          "price": 199,
+          "unit": "1玉",
+          "category": "野菜・果物"
+        },
+        {
+          "name": "白菜",
+          "price": 129,
+          "unit": "1カット",
+          "category": "野菜・果物"
+        }
+      ],
       "flyerImageUrls": [
         "https://image.tokubai.co.jp/images/bargain_office_leaflets/w=552,h=444,mc=true,wo=0,ho=0,cw=552,ch=444,aw=552/9919620.jpg?1796284541",
         "https://image.tokubai.co.jp/images/bargain_office_leaflets/w=552,h=444,mc=true,wo=0,ho=0,cw=552,ch=444,aw=552/9919621.jpg?1796284542"
