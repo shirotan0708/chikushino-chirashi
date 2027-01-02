@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:42:53.589Z",
+  "updatedAt": "2027-01-02T03:19:50.804Z",
   "categories": [
     "精肉",
     "鮮魚",
@@ -18,19 +18,19 @@
       "status": "ok",
       "items": [
         {
-          "name": "黒毛和牛バラ切落し",
+          "name": "国内産 黒毛和牛バラ切落し",
           "price": 399,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "豚モモ切落し",
+          "name": "国内産 豚モモ切落し",
           "price": 100,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "豚小間切",
+          "name": "国内産(冷凍) 豚小間切",
           "price": 89,
           "unit": "100g当り",
           "category": "精肉"
@@ -42,31 +42,31 @@
           "category": "鮮魚"
         },
         {
-          "name": "ボイルズワイガニハーフポーション",
+          "name": "ボイルズワイガニ ハーフポーション",
           "price": 6990,
           "unit": "1パック(約800g)",
           "category": "鮮魚"
         },
         {
-          "name": "ボイルズワイガニ4L3肩",
+          "name": "ボイルズワイガニ 4L3肩",
           "price": 6990,
           "unit": "1パック",
           "category": "鮮魚"
         },
         {
-          "name": "黒毛和牛バラスライス",
+          "name": "国内産 黒毛和牛バラうす切",
           "price": 599,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "牛小間切(国産牛脂入り)",
+          "name": "オーストラリア産 牛小間切",
           "price": 179,
           "unit": "100g当り",
           "category": "精肉"
         },
         {
-          "name": "塩数の子",
+          "name": "北海道産 塩数の子",
           "price": 699,
           "unit": "100g当り",
           "category": "鮮魚"
@@ -78,7 +78,7 @@
           "category": "鮮魚"
         },
         {
-          "name": "ボイルダコ(お刺身用)",
+          "name": "北海道産 ボイルダコ(お刺身用)",
           "price": 359,
           "unit": "100g当り",
           "category": "鮮魚"
@@ -90,49 +90,43 @@
           "category": "鮮魚"
         },
         {
-          "name": "バナメイ無頭エビ",
+          "name": "バナメイ無頭エビ(1.8kg)",
           "price": 2990,
-          "unit": "1ブロック(1.8kg)",
+          "unit": "1ブロック",
           "category": "鮮魚"
         },
         {
-          "name": "ぶなしめじ",
+          "name": "福岡産 ぶなしめじ",
           "price": 99,
           "unit": "1パック(200g)",
           "category": "野菜・果物"
         },
         {
-          "name": "ほうれん草",
+          "name": "福岡産 ほうれん草",
           "price": 99,
           "unit": "1袋",
           "category": "野菜・果物"
         },
         {
-          "name": "玉ねぎ(大玉)",
+          "name": "北海道産 玉ねぎ(大玉)",
           "price": 129,
           "unit": "1ネット(3玉入)",
           "category": "野菜・果物"
         },
         {
-          "name": "えのき",
+          "name": "宮崎産 えのき",
           "price": 79,
           "unit": "1パック(200g)",
           "category": "野菜・果物"
         },
         {
-          "name": "CPフーズ 豚汁の具",
-          "price": 149,
-          "unit": "1パック",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "メークイン",
+          "name": "北海道産 メークイン",
           "price": 99,
           "unit": "1袋",
           "category": "野菜・果物"
         },
         {
-          "name": "バナナ",
+          "name": "フィリピン産 バナナ",
           "price": 99,
           "unit": "1袋",
           "category": "野菜・果物"
@@ -144,27 +138,15 @@
           "category": "その他"
         },
         {
-          "name": "日清 どん兵衛 各種",
+          "name": "日清 どん兵衛",
           "price": 119,
           "unit": "各1個",
           "category": "その他"
         },
         {
-          "name": "断然お得生切り餅",
-          "price": 799,
-          "unit": "1袋(1kg)",
-          "category": "その他"
-        },
-        {
-          "name": "マルコメ 料亭の味 インスタントみそ汁",
-          "price": 299,
-          "unit": "1袋(24食)",
-          "category": "その他"
-        },
-        {
           "name": "長崎ごま豆腐・ピーナッツ豆腐",
           "price": 199,
-          "unit": "各1パック(120g×2)",
+          "unit": "よりどり2パック",
           "category": "その他"
         },
         {
@@ -174,13 +156,7 @@
           "category": "その他"
         },
         {
-          "name": "元祖糸島あげ",
-          "price": 89,
-          "unit": "1枚",
-          "category": "その他"
-        },
-        {
-          "name": "ポテトチップス 各種",
+          "name": "CGC ポテトチップス",
           "price": 199,
           "unit": "各1袋",
           "category": "その他"
@@ -192,61 +168,73 @@
           "category": "飲料・お酒"
         },
         {
-          "name": "プチシュー/プチエクレア",
-          "price": 169,
-          "unit": "各1パック",
-          "category": "その他"
-        },
-        {
           "name": "アジフライ",
           "price": 99,
           "unit": "1枚",
           "category": "惣菜"
         },
         {
-          "name": "土付きごぼう",
+          "name": "平野 元祖 糸島あげ",
+          "price": 89,
+          "unit": "1枚",
+          "category": "その他"
+        },
+        {
+          "name": "オランジェ プチシュー / プチエクレア",
+          "price": 169,
+          "unit": "各1パック",
+          "category": "その他"
+        },
+        {
+          "name": "マルコメ 料亭の味 インスタントみそ汁",
+          "price": 299,
+          "unit": "1袋(24食)",
+          "category": "その他"
+        },
+        {
+          "name": "断然お得 生切り餅",
+          "price": 799,
+          "unit": "よりどり2袋(1袋1kg)",
+          "category": "その他"
+        },
+        {
+          "name": "青森産 土付きごぼう",
           "price": 199,
           "unit": "1袋",
           "category": "野菜・果物"
         },
         {
-          "name": "れんこん",
-          "price": 79,
-          "unit": "100g当り",
-          "category": "野菜・果物"
-        },
-        {
-          "name": "人参",
+          "name": "北海道産 人参",
           "price": 149,
           "unit": "1袋",
           "category": "野菜・果物"
         },
         {
-          "name": "CPフーズ 筑前煮の具",
-          "price": 199,
-          "unit": "1パック",
+          "name": "佐賀産 れんこん",
+          "price": 79,
+          "unit": "100g当り",
           "category": "野菜・果物"
         },
         {
-          "name": "カネゲン どんこしいたけ",
+          "name": "大分県 どんこしいたけ",
           "price": 599,
           "unit": "1パック(40g)",
           "category": "野菜・果物"
         },
         {
-          "name": "うまかぶり お刺身用ブロック(背側)",
+          "name": "熊本産 うまかぶり お刺身用ブロック(背側)",
           "price": 599,
           "unit": "100g当り",
           "category": "鮮魚"
         },
         {
-          "name": "うまかぶり お刺身用ブロック(腹側)",
+          "name": "熊本産 うまかぶり お刺身用ブロック(腹側)",
           "price": 699,
           "unit": "100g当り",
           "category": "鮮魚"
         },
         {
-          "name": "天然本マグロ中トロ お刺身用ブロック",
+          "name": "アイルランド産 天然本マグロ中トロ お刺身用ブロック",
           "price": 1299,
           "unit": "100g当り",
           "category": "鮮魚"
@@ -264,13 +252,13 @@
           "category": "鮮魚"
         },
         {
-          "name": "ボイルズワイガニハーフポーション",
+          "name": "ボイルズワイガニ ハーフポーション",
           "price": 3990,
           "unit": "1パック(約500g)",
           "category": "鮮魚"
         },
         {
-          "name": "塩数の子",
+          "name": "ドイツ産 塩数の子",
           "price": 499,
           "unit": "100g当り",
           "category": "鮮魚"
@@ -282,13 +270,13 @@
           "category": "鮮魚"
         },
         {
-          "name": "天然本マグロたっぷり握り寿司",
+          "name": "天然本マグロ たっぷり握り寿司",
           "price": 2990,
           "unit": "1パック",
           "category": "惣菜"
         },
         {
-          "name": "生サーモンたっぷり握り寿司",
+          "name": "生サーモン たっぷり握り寿司",
           "price": 1990,
           "unit": "1パック",
           "category": "惣菜"
@@ -297,24 +285,6 @@
           "name": "清水物産 なまらでっかいミルクレープロール",
           "price": 1690,
           "unit": "1個",
-          "category": "その他"
-        },
-        {
-          "name": "エバラ すき焼のたれ",
-          "price": 279,
-          "unit": "1本(500ml)",
-          "category": "その他"
-        },
-        {
-          "name": "うさぎもち 特別栽培米ひよく丸餅",
-          "price": 1190,
-          "unit": "1袋(800g)",
-          "category": "その他"
-        },
-        {
-          "name": "CGC 北海道産大豆きな粉",
-          "price": 99,
-          "unit": "1袋(100g)",
           "category": "その他"
         },
         {
@@ -327,6 +297,18 @@
           "name": "CGC みりんタイプ・料理酒",
           "price": 179,
           "unit": "各1本(1L)",
+          "category": "その他"
+        },
+        {
+          "name": "エバラ すき焼のたれ",
+          "price": 279,
+          "unit": "1本(500ml)",
+          "category": "その他"
+        },
+        {
+          "name": "うさぎもち 特別栽培米 ひよく丸餅",
+          "price": 1190,
+          "unit": "1袋(800g)",
           "category": "その他"
         },
         {
@@ -346,6 +328,12 @@
           "price": 699,
           "unit": "1パック(180g×5)",
           "category": "その他"
+        },
+        {
+          "name": "CGC 北海道産 大豆きな粉",
+          "price": 99,
+          "unit": "1袋(100g)",
+          "category": "その他"
         }
       ],
       "flyerImageUrls": [
@@ -361,11 +349,23 @@
         {
           "name": "寿司盛合せ",
           "price": 7999,
-          "unit": "1桶",
+          "unit": "1盛",
           "category": "惣菜"
         },
         {
-          "name": "本まぐろ入り刺身盛合せ",
+          "name": "寿司盛合せ",
+          "price": 3999,
+          "unit": "1盛",
+          "category": "惣菜"
+        },
+        {
+          "name": "寿司盛合せ",
+          "price": 4999,
+          "unit": "1盛",
+          "category": "惣菜"
+        },
+        {
+          "name": "本まぐろづくし刺身用",
           "price": 2980,
           "unit": "1パック",
           "category": "鮮魚"
@@ -377,7 +377,7 @@
           "category": "鮮魚"
         },
         {
-          "name": "ボイルズワイガニ",
+          "name": "ボイルずわいがに",
           "price": 3980,
           "unit": "1パック",
           "category": "鮮魚"
@@ -390,30 +390,42 @@
         },
         {
           "name": "国産黒毛和牛 すきやき用",
+          "price": 880,
+          "unit": "100gあたり",
+          "category": "精肉"
+        },
+        {
+          "name": "国産黒毛和牛 焼肉用",
           "price": 2980,
           "unit": "1パック",
           "category": "精肉"
         },
         {
-          "name": "国産とらふぐちり鍋用",
+          "name": "オードブル盛合せ",
+          "price": 3780,
+          "unit": "1盛",
+          "category": "惣菜"
+        },
+        {
+          "name": "中華オードブル",
+          "price": 3580,
+          "unit": "1盛",
+          "category": "惣菜"
+        },
+        {
+          "name": "国産牛もつ鍋用セット",
           "price": 1980,
           "unit": "1パック",
-          "category": "鮮魚"
+          "category": "精肉"
         },
         {
-          "name": "新春祝オードブル",
-          "price": 3780,
+          "name": "いちご",
+          "price": 580,
           "unit": "1パック",
-          "category": "惣菜"
+          "category": "野菜・果物"
         },
         {
-          "name": "新春中華オードブル",
-          "price": 3580,
-          "unit": "1パック",
-          "category": "惣菜"
-        },
-        {
-          "name": "サントリー ウイスキー 角瓶",
+          "name": "サントリー 角瓶",
           "price": 1480,
           "unit": "700ml",
           "category": "飲料・お酒"
@@ -421,7 +433,7 @@
         {
           "name": "アサヒ スーパードライ",
           "price": 1198,
-          "unit": "350ml×6缶パック",
+          "unit": "6缶パック",
           "category": "飲料・お酒"
         }
       ],
@@ -448,99 +460,8 @@
       "id": "direx-hara",
       "name": "ダイレックス原店",
       "sourceUrl": "https://tokubai.co.jp/%E3%83%80%E3%82%A4%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9/33142",
-      "status": "ok",
-      "items": [
-        {
-          "name": "サッポロ 生ビール黒ラベル 缶 (350ml×6缶)",
-          "price": 937,
-          "unit": "1パック",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "クリアアサヒ (350ml×6缶)",
-          "price": 799,
-          "unit": "1パック",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "アサヒ ドライゼロ (350ml)",
-          "price": 126,
-          "unit": "1本",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "コカ・コーラ社 やかんの麦茶 / アクエリアス (2L)",
-          "price": 120,
-          "unit": "1本",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "コカ・コーラ / 炭酸飲料 (各種)",
-          "price": 138,
-          "unit": "1本",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "ジョージア各種 (185g缶)",
-          "price": 55,
-          "unit": "1缶",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "ネスカフェ ゴールドブレンド エコ&システムパック",
-          "price": 462,
-          "unit": "1個",
-          "category": "飲料・お酒"
-        },
-        {
-          "name": "日清食品 どん兵衛 / U.F.O. 各種",
-          "price": 129,
-          "unit": "1個",
-          "category": "その他"
-        },
-        {
-          "name": "お菓子アソートパック",
-          "price": 277,
-          "unit": "1袋",
-          "category": "その他"
-        },
-        {
-          "name": "アリエール ジェルボール4D 詰替用",
-          "price": 399,
-          "unit": "1個",
-          "category": "日用品"
-        },
-        {
-          "name": "ニベア スキンミルク",
-          "price": 399,
-          "unit": "1本",
-          "category": "日用品"
-        },
-        {
-          "name": "ホットプレート",
-          "price": 2719,
-          "unit": "1台",
-          "category": "その他"
-        },
-        {
-          "name": "マイコン炊飯ジャー",
-          "price": 8173,
-          "unit": "1台",
-          "category": "その他"
-        },
-        {
-          "name": "洗濯用ピンチハンガー",
-          "price": 726,
-          "unit": "1個",
-          "category": "日用品"
-        },
-        {
-          "name": "ペットフード チャオちゅ～る 各種",
-          "price": 1228,
-          "unit": "1パック",
-          "category": "日用品"
-        }
-      ],
+      "status": "extract_failed",
+      "items": [],
       "flyerImageUrls": [
         "https://image.tokubai.co.jp/images/bargain_office_leaflets/w=552,h=444,mc=true,wo=0,ho=0,cw=552,ch=444,aw=552/10010365.jpg?1798007424",
         "https://image.tokubai.co.jp/images/bargain_office_leaflets/w=552,h=444,mc=true,wo=0,ho=0,cw=552,ch=444,aw=630/10010366.jpg?1798007425"
